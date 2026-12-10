@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230"><g><defs>
+  <clipPath id="clipa"><rect width="590" height="230" rx="18"/></clipPath>
+  <filter id="blura" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="graina"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<g clip-path="url(#clipa)">
+  <rect width="590" height="230" fill="#11151c"/>
+  <circle cx="480" cy="60" r="140" fill="#9f1239" opacity="0.6" filter="url(#blura)">
+  <animate attributeName="cx" values="480;420;480" dur="15s" repeatCount="indefinite"/>
+  <animate attributeName="cy" values="60;90;60" dur="15s" repeatCount="indefinite"/>
+</circle><circle cx="80" cy="230" r="110" fill="#7c3aed" opacity="0.35" filter="url(#blura)">
+  <animate attributeName="cx" values="80;130;80" dur="17s" repeatCount="indefinite"/>
+  <animate attributeName="cy" values="230;210;230" dur="17s" repeatCount="indefinite"/>
+</circle>
+  <rect width="590" height="230" filter="url(#graina)" opacity="0.06"/>
+</g>
+<rect x="0.5" y="0.5" width="589" height="229" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.07"/><g opacity="0.07"><line x1="300" x2="590" y1="20" y2="20" stroke="#fff"/><line x1="300" x2="590" y1="29" y2="29" stroke="#fff"/><line x1="300" x2="590" y1="38" y2="38" stroke="#fff"/><line x1="300" x2="590" y1="47" y2="47" stroke="#fff"/><line x1="300" x2="590" y1="56" y2="56" stroke="#fff"/><line x1="300" x2="590" y1="65" y2="65" stroke="#fff"/><line x1="300" x2="590" y1="74" y2="74" stroke="#fff"/><line x1="300" x2="590" y1="83" y2="83" stroke="#fff"/><line x1="300" x2="590" y1="92" y2="92" stroke="#fff"/><line x1="300" x2="590" y1="101" y2="101" stroke="#fff"/><line x1="300" x2="590" y1="110" y2="110" stroke="#fff"/><line x1="300" x2="590" y1="119" y2="119" stroke="#fff"/><line x1="300" x2="590" y1="128" y2="128" stroke="#fff"/><line x1="300" x2="590" y1="137" y2="137" stroke="#fff"/><line x1="300" x2="590" y1="146" y2="146" stroke="#fff"/><line x1="300" x2="590" y1="155" y2="155" stroke="#fff"/><line x1="300" x2="590" y1="164" y2="164" stroke="#fff"/><line x1="300" x2="590" y1="173" y2="173" stroke="#fff"/><line x1="300" x2="590" y1="182" y2="182" stroke="#fff"/><line x1="300" x2="590" y1="191" y2="191" stroke="#fff"/><line x1="300" x2="590" y1="200" y2="200" stroke="#fff"/><line x1="300" x2="590" y1="209" y2="209" stroke="#fff"/><line x1="300" x2="590" y1="218" y2="218" stroke="#fff"/><line x1="300" x2="590" y1="227" y2="227" stroke="#fff"/></g>
+<text x="32" y="56" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="3" fill="#fff" fill-opacity="0.35">ABOUT</text>
+<text x="32" y="100" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#fff">Building AI for government.</text>
+<text x="32" y="134" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#fff" fill-opacity="0.55">IRL.</text>
+<text x="32" y="176" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#fff" fill-opacity="0.5">&gt; consumer tech &amp; fun stuff on the side<tspan fill-opacity="0.9">_<animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></tspan></text></g>
+<g transform="translate(604,0)"><defs>
+  <clipPath id="clipt1"><rect width="296" height="108.0" rx="16"/></clipPath>
+  <filter id="blurt1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="graint1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<g clip-path="url(#clipt1)">
+  <rect width="296" height="108.0" fill="#11151c"/>
+  <circle cx="240" cy="0" r="90" fill="#1e3a8a" opacity="0.6" filter="url(#blurt1)">
+  <animate attributeName="cx" values="240;200;240" dur="14s" repeatCount="indefinite"/>
+  <animate attributeName="cy" values="0;30;0" dur="14s" repeatCount="indefinite"/>
+</circle>
+  <rect width="296" height="108.0" filter="url(#graint1)" opacity="0.06"/>
+</g>
+<rect x="0.5" y="0.5" width="295" height="107.0" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.07"/><g transform="translate(148.0,38.0)"><path d="M-14,-10 h28 a5,5 0 0 1 5,5 v14 a5,5 0 0 1 -5,5 h-14 l-8,7 v-7 h-6 a5,5 0 0 1 -5,-5 v-14 a5,5 0 0 1 5,-5 z" fill="#d97757"/>
+<circle cx="-7" cy="2" r="2" fill="#fff"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="0" cy="2" r="2" fill="#fff"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" begin=".2s" repeatCount="indefinite"/></circle>
+<circle cx="7" cy="2" r="2" fill="#fff"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" begin=".4s" repeatCount="indefinite"/></circle></g>
+<text x="148.0" y="76.0" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.5" fill="#fff" fill-opacity="0.55">TALKS TO CLAUDE</text>
+<text x="148.0" y="92.0" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#fff" fill-opacity="0.3">most of the time, honestly</text></g>
+<g transform="translate(604,122.0)"><defs>
+  <clipPath id="clipt2"><rect width="296" height="108.0" rx="16"/></clipPath>
+  <filter id="blurt2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="graint2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<g clip-path="url(#clipt2)">
+  <rect width="296" height="108.0" fill="#11151c"/>
+  <circle cx="40" cy="110" r="90" fill="#4c1d95" opacity="0.6" filter="url(#blurt2)">
+  <animate attributeName="cx" values="40;90;40" dur="16s" repeatCount="indefinite"/>
+  <animate attributeName="cy" values="110;80;110" dur="16s" repeatCount="indefinite"/>
+</circle>
+  <rect width="296" height="108.0" filter="url(#graint2)" opacity="0.06"/>
+</g>
+<rect x="0.5" y="0.5" width="295" height="107.0" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.07"/><g transform="translate(148.0,38.0)"><path d="M0,-14 L4,-4 L15,-4 L6,3 L9,14 L0,7 L-9,14 L-6,3 L-15,-4 L-4,-4 Z" fill="#f5b301"/></g>
+<text x="148.0" y="76.0" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.5" fill="#fff" fill-opacity="0.55">BUILDING IN PUBLIC</text>
+<text x="148.0" y="92.0" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#fff" fill-opacity="0.3">shipping: spork.fit</text></g></svg>
