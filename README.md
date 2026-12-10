@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="rohaan singh: build, ship, repeat" />
+  <img src="assets/hero.svg" width="100%" alt="Rohaan Singh: build, ship, repeat" />
 </p>
 
 <p align="center">
