@@ -17,7 +17,7 @@ The golden retriever is the intern. He reviews every commit. He has approved all
 ### Inventory
 
 <p align="center">
-  <img src="assets/inventory.png" width="100%" alt="Inventory: four coffees, Claude, a spork, zero red tape, one good boy, vibes." />
+  <img src="assets/inventory.png" width="100%" alt="Inventory: coffee, Claude, a spork, zero red tape, one good boy, vibes." />
 </p>
 
 Also in the bag: TypeScript, React, Node.js, Tailwind, Vite, Claude Code and Netlify.
